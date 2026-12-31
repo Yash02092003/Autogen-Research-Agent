@@ -1,0 +1,4 @@
+autogen-agentchat >= 0.7 , < 0.8
+autogen-ext[ollama] >= 0.7 , < 0.8
+pydantic >= 2
+pytest
